@@ -1,16 +1,4 @@
-"""
-parser.py
 
-Core analysis engine for Page Pulse.
-
-Given a URL, fetches the page over HTTP(S) and extracts a set of
-lightweight "page health" signals: response status, response time,
-title, meta description, heading structure, image accessibility,
-and an approximate word count.
-
-Kept deliberately dependency-light (requests + BeautifulSoup) so the
-whole tool can run comfortably on a free-tier deployment.
-"""
 
 from __future__ import annotations
 
