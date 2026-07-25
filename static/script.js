@@ -1,12 +1,4 @@
-/**
- * script.js
- *
- * Frontend logic for Page Pulse:
- *  - submits the URL form to POST /analyze via fetch
- *  - renders the JSON report as "vital" cards
- *  - handles loading / error states
- *  - dark mode toggle, copy-report, and PDF export bonus features
- */
+
 
 (() => {
   "use strict";
