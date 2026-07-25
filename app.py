@@ -1,15 +1,4 @@
-"""
-app.py
 
-Flask application entry point for Page Pulse.
-
-Exposes:
-    GET  /          -> renders the dashboard UI
-    POST /analyze    -> accepts {"url": "..."} and returns a JSON audit report
-
-The route layer is intentionally thin: all analysis logic lives in
-parser.py so it can be unit-tested independently of Flask.
-"""
 
 from __future__ import annotations
 
