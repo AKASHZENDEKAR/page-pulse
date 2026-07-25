@@ -1,11 +1,4 @@
-"""
-tests/test_parser.py
 
-Unit tests for parser.py's analyze_url() and its helpers.
-
-All HTTP calls are mocked with unittest.mock — tests never hit the
-real network, so they're fast and deterministic in CI.
-"""
 
 import sys
 import os
